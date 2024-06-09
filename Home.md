@@ -1,0 +1,20 @@
+SQL: https://www.sqlite.org
+- [ ] create vault table (same as in cli) 
+- [ ] create table passwords 
+- [ ] create table users
+- [ ] setup relation between vault and user (ALTER TABLE) (see foreign keys, might be not enabled in sqllite)
+- [ ] setup relation between vauult and password (alter table)
+- [ ] insert data into each table for 10 users (you can generate these data, make it random)
+- [ ] perform a join that will display all password within all vaults for user with id=X
+- [ ] show a list of users without vaults
+- [ ] show a list of users without passwords but with vaults
+- [ ] count total amount of password for each user
+- [ ] count total amount of passwords for each user within each vault 
+- [ ] list all users that have at least 2 vaults with more than 5 passwords
+- [ ] create an index on vault.title columt (EXTRA: explain what for index is used and how it works, you can learn about B-tree, binary-tree)
+- [ ] create table `shared_vaults` -> {vault_id:int, user_id:int, shared_until:datetime} with foreignk keys
+- [ ] create table `shared_passwords` -> {password_id:int, user_id:int, shared_until:datetime} with foreignk keys
+- [ ] fill new tables with some data 
+- [ ] list all passwords that were shared with user X
+- [ ] list all passwords that user X shared with anyone
+- [ ] list shared passwords that are expired
